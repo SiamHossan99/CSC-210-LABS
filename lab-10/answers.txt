@@ -1,0 +1,55 @@
+Name: Siam Hossan
+Lab 10 - Mouse Input Handling and Multimedia Processing
+
+Station 1 - CirclePlotter
+
+a. CirclePlotter contains the main() method.
+b. Circles are drawn on CirclePanel.
+c. CirclePanel extends JPanel.
+d. MouseListener.
+e. paintComponent(Graphics g).
+f. Line 27: private final int radius = 20;
+g. circleCenters, a List<Point>.
+h. g.drawOval() draws the circles.
+i. mouseClicked(), mousePressed(), mouseReleased(),
+   mouseEntered(), and mouseExited().
+j. mouseClicked().
+
+Station 2 - SquarePlotter
+
+a. SquarePlotter draws squares instead of circles and
+   allows existing squares to be dragged.
+b. MouseListener and MouseMotionListener.
+c. mousePressed(), mouseReleased(), mouseClicked(),
+   and mouseDragged().
+d. mouseDragged().
+e. mouseReleased() clears the selected square and stops dragging.
+f. If insideExisting is false, a new square is created.
+   If true, no new square is created because the mouse
+   clicked inside an existing square.
+g. mouseDragged() and mouseMoved().
+
+Station 3 - SquarePlotterAdvanced
+
+a. The program supports rotating and resizing squares.
+b. Lines 206-218 handle resizing.
+   Lines 219-224 handle rotation.
+   Print statements were added to report size and angle.
+c. No new interfaces were added. It still implements
+   MouseListener and MouseMotionListener.
+
+Station 4 - HelloJavaFX
+
+a. Hello, JavaFX!
+b. The label remains centered when the window is resized.
+c. javafx.application.Application manages the application.
+   javafx.scene.Scene holds the interface.
+   javafx.scene.control.Label displays text.
+   javafx.scene.layout.StackPane organizes components.
+   javafx.stage.Stage represents the window.
+d. Application.
+e. start(Stage primaryStage).
+f. Line 10: Label label = new Label("Hello, JavaFX!");
+g. Line 14: primaryStage.setTitle("My First JavaFX App");
+h. Commenting out line 16 prevents the window from appearing
+   because primaryStage.show() is not executed.
