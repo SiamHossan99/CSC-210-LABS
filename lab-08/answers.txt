@@ -1,0 +1,26 @@
+Name: Siam Hossan
+Lab 08 - Processing Data
+
+Station 1 - CircleSizeSlider
+a. The stateChanged() method of the ChangeListener updates the circle size.
+b. The circle is drawn by paintComponent(). The repaint() method requests a redraw whenever the slider changes.
+
+Station 2 - Random Programs
+a. Both programs retrieve random bytes from the RANDOM.ORG API.
+b. The data is truly random in the sense that RANDOM.ORG uses atmospheric noise instead of a conventional pseudo-random algorithm.
+
+Station 3 - LogisticMapGenerator
+a. Growth rates from 0 to 1 lead to extinction.
+b. Growth rates greater than 1 and less than 3 lead to a stable population.
+c. Growth rates greater than 3 and up to 4 can produce periodic oscillations or chaotic behavior.
+
+Station 4 - Static Graphs
+a. Changed the CSVtoPNG graph color from blue to red and increased the GraphFromCSV dot size from 4 to 8 pixels.
+
+Station 5 - Animated Visualization
+a. Changed the animation timer interval from 100 to 200 milliseconds. The animated graph displays points gradually, while the static graph displays all points together.
+
+Station 6 - GUI Interface
+a. Changed the population graph color from blue to red.
+b. The Draw button and changes to the iterations slider trigger graph updates.
+c. The logistic map results support the original conclusions. Higher growth rates can produce repeating patterns as well as chaotic behavior.
