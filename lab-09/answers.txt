@@ -1,0 +1,50 @@
+Name: Siam Hossan
+Lab 09 - Streaming Data
+
+Station 1 - CircleDisplay
+a. CircleDisplay() sets the preferred panel size and white background.
+b. paintComponent() runs when Swing needs to draw or repaint the panel.
+c. JPanel is a lightweight Swing container used to display and organize GUI components.
+d. Changed the circle color from blue to red and diameter from 100 to 200.
+Source: https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/javax/swing/JPanel.html
+
+Station 2 - Continuous Logistic Growth
+a. The term (1 - x/K) limits population growth.
+b. No. With normal positive parameters, the continuous model behaves predictably.
+c. With a positive growth rate and initial population, it converges to the carrying capacity.
+d. A positive initial population does not collapse under normal positive growth conditions.
+e. No. The carrying capacity limits population growth.
+Modification: Changed the initial population from 0.1 to 0.3.
+
+Station 4 - Sierpinski Triangle
+a. Recursion repeatedly divides each triangle into three smaller triangles.
+b. fillTriangle() determines the shape of each triangle.
+c. drawSierpinski() determines the entire recursive pattern.
+d. Both repeatedly apply a rule to produce new results.
+
+Station 5 - Random Streams
+a. The programs retrieve and display random hexadecimal bytes.
+b. They obtain random data from the RANDOM.ORG API.
+c. RANDOM.ORG obtains randomness from atmospheric noise rather than a conventional pseudorandom algorithm.
+
+Station 6 - CarrotGenerator
+a. The numbers are pseudorandom because java.util.Random is used.
+b. They determine the x and y coordinates of carrots.
+c. The timer executes every 2000 milliseconds.
+d. actionPerformed() creates a carrot and calls repaint().
+e. The carrots ArrayList stores all carrots.
+
+Station 9 - Sprite Loading
+a. BufferedImage.
+b. The image is resources/sprite.png. It shows a small game character holding a sword.
+c. SpritePanel displays the BufferedImage using paintComponent().
+
+Station 15 - Arcade Game Refactor
+a. InputHandler handles keyboard input.
+b. Wolf represents the player.
+c. Carrot represents rabbit food.
+d. Rabbit manages movement and wall bouncing.
+e. Ecosystem manages creatures and collision rules.
+f. Fungus consumes carrots and the wolf through collisions.
+g. SpriteSheets creates four animation frames for wolves and rabbits. The game timer cycles through the frames.
+
